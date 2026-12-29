@@ -73,3 +73,9 @@ For complex diagrams, keep the macro body limited to one code block.
 - Publisher support URL
 - Publisher privacy-policy URL
 - Publisher terms URL or standard Marketplace end-user agreement
+
+## Public URLs
+
+- Privacy policy: https://github.com/jinrudals/confluence-codegraph/blob/main/docs/privacy-policy.md
+- Support: https://github.com/jinrudals/confluence-codegraph/issues
+- Support email: jinrudals135@naver.com
