@@ -1,0 +1,26 @@
+{
+  "name": "confluence-plantuml-macro",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "test": "tsx --test src/plantuml.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@forge/bridge": "7.5.1",
+    "@plantuml/core": "1.2026.10",
+    "dompurify": "^3.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3",
+    "vite": "8.4.6"
+  },
+  "overrides": {
+    "prosemirror-view": "^1.42.3"
+  }
+}

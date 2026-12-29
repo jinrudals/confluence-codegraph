@@ -1,0 +1,14 @@
+modules:
+  macro:
+    - key: plantuml-diagram
+      resource: plantuml
+      title: PlantUML diagram
+      description: Render PlantUML source from a code block in the macro body.
+      layout: bodied
+resources:
+  - key: plantuml
+    path: dist
+app:
+  runtime:
+    name: nodejs24.x
+permissions: {}
