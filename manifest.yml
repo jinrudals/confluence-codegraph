@@ -1,14 +1,15 @@
 modules:
   macro:
-    - key: plantuml-diagram
-      resource: plantuml
-      title: PlantUML diagram
-      description: Render PlantUML source from a code block in the macro body.
+    - key: codegraph-diagram
+      resource: codegraph-ui
+      title: CodeGraph
+      description: Render PlantUML, Mermaid, or DBML source from a code block.
       layout: bodied
 resources:
-  - key: plantuml
+  - key: codegraph-ui
     path: dist
 app:
   runtime:
     name: nodejs24.x
+  id: ari:cloud:ecosystem::app/1b9c9627-4db3-47d6-aaee-bd1edfff9ef7
 permissions: {}
