@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Publisher:** jinrudals135@naver.com
+**Publisher:** Benjamin Jin
 
 **Effective date:** December 30, 2026
 
