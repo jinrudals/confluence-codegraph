@@ -26,6 +26,18 @@ npm run typecheck
 npm run build
 ```
 
+## Marketplace launch
+
+The free Marketplace launch package is defined in:
+
+- [Marketplace listing draft](./docs/marketplace-listing.md)
+- [Privacy policy draft](./docs/privacy-policy.md)
+- [Support policy](./docs/support-policy.md)
+- [Launch checklist](./docs/marketplace-launch-checklist.md)
+
+The policy documents contain placeholders for publisher details and require
+review by the publisher or legal counsel before public use.
+
 ## Forge setup
 
 Register the app with Forge CLI to generate its app ID, then deploy and install
