@@ -1,13 +1,11 @@
-# Privacy Policy Draft
+# Privacy Policy
 
-> Replace all `[PUBLISHER ...]` placeholders before publication. This draft
-> describes the current app implementation and should be reviewed for legal,
-> GDPR, and Atlassian Marketplace requirements.
+**Publisher:** Benjamin Jin
 
-**Publisher:** [PUBLISHER LEGAL NAME]
+**Effective date:** December 30, 2026
 
-**Effective date:** [EFFECTIVE DATE]
-**Support:** [SUPPORT EMAIL OR URL]
+**Support:** jinrudals135@naver.com
+**Support page:** https://github.com/jinrudals/confluence-codegraph/issues
 
 ## Overview
 
@@ -67,13 +65,14 @@ Confluence page.
 ## Data rights requests
 
 Send privacy, access, correction, or deletion requests to
-[PUBLISHER PRIVACY EMAIL OR URL]. The publisher will coordinate with the
-customer and Atlassian as required.
+jinrudals135@naver.com. The publisher will coordinate with the customer and
+Atlassian as required.
 
 ## Changes
 
 The effective date will be updated when this policy materially changes.
 
-## Legal review
+## Terms
 
-[PUBLISHER LEGAL COUNSEL REVIEW STATEMENT]
+This policy describes the app's current implementation and may be updated when
+the app or its data practices change.

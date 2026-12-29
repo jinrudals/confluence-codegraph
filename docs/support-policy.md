@@ -2,10 +2,10 @@
 
 ## Support channels
 
-- Support URL: [SUPPORT URL]
-- Support email: [SUPPORT EMAIL]
+- Support URL: https://github.com/jinrudals/confluence-codegraph/issues
+- Support email: jinrudals135@naver.com
 - Response target: within 2 business days
-- Bug reports: [BUG REPORT URL]
+- Bug reports: https://github.com/jinrudals/confluence-codegraph/issues
 
 ## Included support
 
@@ -28,7 +28,7 @@ Support is not provided for:
 
 ## Security reports
 
-Send suspected vulnerabilities to [SECURITY EMAIL].
+Send suspected vulnerabilities to jinrudals135@naver.com.
 
 Include affected app version, reproduction steps, impact, and relevant log
 details. Do not publish an unverified security issue before the publisher has
@@ -37,4 +37,4 @@ acknowledged it.
 ## Escalation
 
 Critical security or availability incidents will be acknowledged within
-[TARGET HOURS] and receive a status update within [UPDATE CADENCE].
+2 business days and receive a status update at least every 2 business days.
